@@ -1,0 +1,13 @@
+.container {
+    background-color: white;
+    border-radius: 20px;
+}
+
+.title {
+    font-size: clamp(18px, 2vw, 30px);
+    font-weight: 700;
+}
+
+.size {
+    font-size: clamp(20px, 2vw, 30px);
+}

@@ -1,0 +1,29 @@
+.personal {
+    background-color: var(--accent);
+}
+
+.cvSection {
+    min-height: 50px;
+}
+
+.cvTitle {
+    color: var(--accent);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.name {
+    font-size: max(30px, 3.5vw);
+}
+
+.info {
+    font-size: max(9px, 1.1vw);
+}
+
+.contentFont {
+    font-size: 10px;
+}
+
+.justify {
+    text-align: justify;
+}
